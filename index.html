@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" type="text/css" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HOME</title>
+</head>
+<body>
+
+<nav class="navbar">
+  <h2 >CATHA'S SUPERMARKET</h2>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+<H1><u>HOME</u></H1>
+
+  <script>
+       function toggleMenu() {
+  const navLinks = document.getElementById('navLinks');
+  navLinks.classList.toggle('active');
+}
+</script>
+
+<section>
+<p class="hero-text">
+Welcome to our supermarket — your one-stop destination for quality products and great service. We take pride in offering a wide variety of fresh foods, household essentials, and everyday items to make your life easier. Our goal is to create a friendly and convenient shopping experience for all our customers. Whether you’re shopping for your family or picking up something quick, you’ll always find what you need at our supermarket.</p>
+</section>
+<a href="about.html" class="button">Learn More</a>
+
+<section class="content">
+  <div class="colom">
+  <h2>Our Mission</h2>
+  <p>We aim to reduce the growing problem of electronic waste by encouraging recycling , reusing and repurposing of old devices responsibly.</p>
+</div>
+<div class="colomo">
+  <h2>Challenges</h2>
+  <p>Millions of tons of electronics end up in landfills each year, releasing toxic . Were are here to raise awareness and create real change for future generations</p>
+</div>
+</section>
+
+
+<footer class="footer">
+  <div>© 2023 IWB PTY LTD. All rights reserved</div>     
+   <div class="items"><a href="contact.html">Contuct Us</a></div>
+</footer>
+
+
+
+</body>
+</html>

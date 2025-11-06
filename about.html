@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>About Us</title>
+</head>
+<body>
+	<nav class="navbar">
+  <h2>CATHA'S SUPERMARKET</h2>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+<h1><u>About Us</u></h1>
+<p>
+Our supermarket is dedicated to providing customers with quality products at affordable prices. We offer a wide range of fresh groceries, household essentials, and everyday items to meet the needs of our community. Our friendly staff ensures excellent customer service, and we take pride in maintaining a clean and welcoming shopping environment. Whether you’re doing your weekly grocery run or picking up something quick, our supermarket is here to make your shopping experience easy, convenient, and enjoyable.
+</p>
+<div class="container">
+  <div class="items">
+    <audio controls>
+      <source src="scott1.mp3" type="audio/mp3">
+    </audio>
+  </div>
+  <div class="items">
+    <video controls>
+      <source src="video1.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="items">
+    <video controls>
+      <source src="video2.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="items">
+    <video controls>
+      <source src="video3.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="items">
+    <video controls>
+      <source src="video4.mp4" type="video/mp4">
+    </video>
+  </div>
+</div>
+
+
+
+<script>
+function toggleMenu() {
+  const navLinks = document.getElementById('navLinks');
+  navLinks.classList.toggle('active');
+}
+</script>
+<footer class="footer">
+  <div>© 2023 IWB PTY LTD. All rights reserved</div>     
+   <div class="items"><a href="contact.html">Contuct Us</a></div>
+</footer>
+
+
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Contacts</title>
+</head>
+<body>
+	<nav class="navbar">
+  <h2>CATHA'S SUPERMARKET</h2>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+<h1><u>Our Contacts</u></h1>
+<p>
+We value communication with our customers and welcome all your questions, feedback, and suggestions. You can reach us by phone, email, or by visiting our supermarket during business hours. Our friendly customer service team is always ready to assist you with any inquiries about our products, services, or special offers. Stay connected with us through our social media pages for updates, promotions, and community events.
+</p>
+<div class="fomo">
+<form class="form">
+    <label for="name">Name:</label>
+    <input type="text" name="name">
+    <label for="surname">Surname:</label>
+    <input type="text" name="surname">
+    <label for="Email">Email:</label>
+    <input type="text" name="email">
+    <label for="Message">Message:</lable>
+      <input type="text" name="message">
+    <label for="topic of interest">Topic of interest:</lable>
+      <input type="text" name="topic of interest">
+    <button type="Submit">Submit</button>
+
+
+
+  </form>
+  </div>
+
+
+
+<script>
+function toggleMenu() {
+  const navLinks = document.getElementById('navLinks');
+  navLinks.classList.toggle('active');
+}
+</script>
+<footer class="footer">
+  <div>© 2023 IWB PTY LTD. All rights reserved</div>     
+   <div class="items"><a href="contact.html">Contuct Us</a></div>
+</footer>
+
+</body>
+</html>
